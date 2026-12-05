@@ -1,0 +1,44 @@
+name: Daily Agrochem Public Data Update
+
+on:
+  schedule:
+    # 每天 UTC 10:30 运行（即北京时间 18:30，避开盘中并覆盖当日收盘后上市公司公告）
+    - cron: '30 10 * * *'
+  # 支持在 GitHub Actions 页面点击 "Run workflow" 随时手动触发一次
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r scripts/requirements.txt
+
+      - name: Run public data collector
+        run: python scripts/fetch_prices.py
+
+      - name: Commit and push updated JSON if changed
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add agrochem_chain_data.json
+          if git diff --staged --quiet; then
+            echo "No new data changes to commit."
+          else
+            git commit -m "chore(data): auto-update agrochem public announcements & prices"
+            git push
+          fi
+
