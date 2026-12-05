@@ -1,0 +1,1127 @@
+{
+  "meta": {
+    "title": "化工-农药全产业链投研跟踪系统 · V3",
+    "version": "v3.0",
+    "updated_at": "2026-12-05",
+    "auto_pipeline": "GitHub Actions + Python (CNINFO巨潮资讯 + 中农立华公开快讯)",
+    "principle": "数据与界面解耦，支持定时脚本自动采集公开披露动态与报价；无公开精确数据时如实留白，严禁编造或插值填充。"
+  },
+  "tracks": [
+    {
+      "id": "all",
+      "name": "全行业全景 (D)"
+    },
+    {
+      "id": "cycle",
+      "name": "周期弹性与价差 (A)"
+    },
+    {
+      "id": "growth",
+      "name": "创制新品与出海 (B)"
+    },
+    {
+      "id": "reversal",
+      "name": "困境反转与重整 (C)"
+    }
+  ],
+  "stages": [
+    {
+      "id": "raw",
+      "name": "01 · 基础化工原料",
+      "desc": "大宗无机/有机基础原料，决定全行业成本中枢"
+    },
+    {
+      "id": "inter",
+      "name": "02 · 关键中间体",
+      "desc": "高壁垒合成中间体，决定一体化企业超额毛利"
+    },
+    {
+      "id": "tech",
+      "name": "03 · 核心原药 (TC)",
+      "desc": "除草剂/杀虫剂/杀菌剂有效成分，周期弹性核心放大器"
+    },
+    {
+      "id": "form",
+      "name": "04 · 制剂加工与终端",
+      "desc": "海外自主登记证壁垒、复配品牌与全球终端渠道"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "raw_yellow_phosphorus",
+      "stage": "raw",
+      "name": "黄磷 / 工业硅",
+      "category": "无机基础原料",
+      "tracks": [
+        "all",
+        "cycle"
+      ],
+      "unit": "元/吨",
+      "upstream": [],
+      "downstream": [
+        "inter_pmida",
+        "tech_glyphosate"
+      ],
+      "companies": [
+        "600141",
+        "600596"
+      ],
+      "logic": "草甘膦核心成本锚（生产1吨草甘膦约需0.3吨黄磷）。云贵川水电丰枯期电价波动直接主导黄磷价格，进而向草甘膦传导成本支撑。",
+      "points": []
+    },
+    {
+      "id": "raw_acetaldehyde_ammonia",
+      "stage": "raw",
+      "name": "乙醛 / 液氨 / 甲醇",
+      "category": "煤化工/石化基础料",
+      "tracks": [
+        "all",
+        "cycle",
+        "reversal"
+      ],
+      "unit": "元/吨",
+      "upstream": [],
+      "downstream": [
+        "inter_3mp",
+        "inter_phosgene"
+      ],
+      "companies": [
+        "000525",
+        "603599"
+      ],
+      "logic": "合成吡啶碱与光气化中间体的基础碳氮源。煤化工景气度直接影响基础原料采购成本。",
+      "points": []
+    },
+    {
+      "id": "raw_eda_cs2",
+      "stage": "raw",
+      "name": "乙二胺 / 二硫化碳 / 锌盐",
+      "category": "硫化工/胺类基础料",
+      "tracks": [
+        "all",
+        "cycle"
+      ],
+      "unit": "元/吨",
+      "upstream": [],
+      "downstream": [
+        "tech_mancozeb"
+      ],
+      "companies": [
+        "002734"
+      ],
+      "logic": "代森锰锌的核心基础原料（乙二胺与二硫化碳缩合后与硫酸锰、硫酸锌反应）。乙二胺海外供给高度集中，其价格波动是代森锰锌成本端最核心变量。",
+      "points": []
+    },
+    {
+      "id": "inter_3mp",
+      "stage": "inter",
+      "name": "3-甲基吡啶 / 吡啶碱",
+      "category": "杂环关键中间体",
+      "tracks": [
+        "all",
+        "cycle",
+        "reversal"
+      ],
+      "unit": "元/吨",
+      "upstream": [
+        "raw_acetaldehyde_ammonia"
+      ],
+      "downstream": [
+        "tech_paraquat",
+        "tech_diquat",
+        "tech_chlorantraniliprole"
+      ],
+      "companies": [
+        "000525",
+        "002258"
+      ],
+      "logic": "吡啶碱产业链核心枢纽：下游同时供给百草枯、敌草快、毒死蜱及氯虫苯甲酰胺（2,3-二氯吡啶路线）。全球产能高度集中，红太阳具备显著规模与自给优势。",
+      "points": [
+        {
+          "date": "2021-12",
+          "value": 28502,
+          "src": "百川盈孚/亚太实业问询函",
+          "note": "2021年采购均价口径，非红太阳售价"
+        },
+        {
+          "date": "2022-12",
+          "value": 21004,
+          "src": "百川盈孚/亚太实业问询函",
+          "note": "2022年采购均价口径，非红太阳售价"
+        },
+        {
+          "date": "2023-12",
+          "value": 23414,
+          "src": "百川盈孚/亚太实业问询函",
+          "note": "2023年采购均价口径，非红太阳售价"
+        },
+        {
+          "date": "2024-03",
+          "value": 20733,
+          "src": "百川盈孚/亚太实业问询函",
+          "note": "2024Q1采购均价口径，非红太阳售价"
+        }
+      ]
+    },
+    {
+      "id": "inter_pmida",
+      "stage": "inter",
+      "name": "甘氨酸 / 双甘膦 (PMIDA)",
+      "category": "除草剂中间体",
+      "tracks": [
+        "all",
+        "cycle"
+      ],
+      "unit": "元/吨",
+      "upstream": [
+        "raw_yellow_phosphorus"
+      ],
+      "downstream": [
+        "tech_glyphosate"
+      ],
+      "companies": [
+        "600141",
+        "600596",
+        "600389"
+      ],
+      "logic": "草甘膦两大工艺路线（甘氨酸法 vs IDA法）的直接前体。环保督察与氯乙酸供给常常触发甘氨酸阶段性紧缺，放大草甘膦涨价弹性。",
+      "points": []
+    },
+    {
+      "id": "inter_chrysanthemic",
+      "stage": "inter",
+      "name": "贲亭酸甲酯 / 功夫酸",
+      "category": "菊酯核心中间体",
+      "tracks": [
+        "all",
+        "growth",
+        "cycle"
+      ],
+      "unit": "万元/吨",
+      "upstream": [
+        "raw_acetaldehyde_ammonia"
+      ],
+      "downstream": [
+        "tech_pyrethroids"
+      ],
+      "companies": [
+        "600486"
+      ],
+      "logic": "拟除虫菊酯高壁垒中间体，国内实现全产业链自给的企业极少（扬农化工核心护城河），中间体自给率决定菊酯景气低谷期的盈利韧性。",
+      "points": []
+    },
+    {
+      "id": "inter_phosgene",
+      "stage": "inter",
+      "name": "光气 / 邻硝基氯化苯",
+      "category": "高壁垒牌照中间体",
+      "tracks": [
+        "all",
+        "cycle",
+        "growth"
+      ],
+      "unit": "元/吨",
+      "upstream": [
+        "raw_acetaldehyde_ammonia"
+      ],
+      "downstream": [
+        "tech_carbendazim",
+        "tech_chlorantraniliprole",
+        "tech_dicamba"
+      ],
+      "companies": [
+        "603599",
+        "600486"
+      ],
+      "logic": "光气属于国家严格管控牌照资源，新增产能审批极难。拥有光气定点资质的企业在多菌灵、甲基硫菌灵及部分杀虫剂/除草剂中间体环节具备天然供给壁垒。",
+      "points": []
+    },
+    {
+      "id": "inter_triazole_key",
+      "stage": "inter",
+      "name": "1,2,4-三氮唑 / 频呐酮 / 醚化物",
+      "category": "三唑类关键中间体",
+      "tracks": [
+        "all",
+        "cycle",
+        "growth"
+      ],
+      "unit": "万元/吨",
+      "upstream": [
+        "raw_acetaldehyde_ammonia"
+      ],
+      "downstream": [
+        "tech_triazoles"
+      ],
+      "companies": [
+        "600486",
+        "002734",
+        "603639"
+      ],
+      "logic": "三唑类杀菌剂（戊唑醇、苯醚甲环唑、丙环唑、丙硫菌唑等）的共用杂环骨架。三氮唑及配套氯代酮中间体自给能力直接决定三唑类杀菌剂在底部周期的成本优势。",
+      "points": []
+    },
+    {
+      "id": "tech_paraquat",
+      "stage": "tech",
+      "name": "百草枯（42%母药）",
+      "category": "灭生性除草剂",
+      "tracks": [
+        "all",
+        "cycle",
+        "reversal"
+      ],
+      "unit": "元/吨",
+      "upstream": [
+        "inter_3mp"
+      ],
+      "downstream": [
+        "form_global_export",
+        "form_domestic_brand"
+      ],
+      "companies": [
+        "000525"
+      ],
+      "logic": "海外刚需出口品种（东南亚、拉美、澳洲等市场）。供给端高度集中于具备吡啶全产业链的龙头企业，库存低位叠加南半球备货旺季易触发提价。",
+      "points": [
+        {
+          "date": "2022-06",
+          "value": 28000,
+          "src": "互动易/公司IR",
+          "note": "公司确认2022年价格约2.8万元，时点为年内近似"
+        },
+        {
+          "date": "2025-07-30",
+          "value": 15000,
+          "src": "公司调价函",
+          "note": "42%母药上涨至1.5万/吨"
+        },
+        {
+          "date": "2026-03-04",
+          "value": 17000,
+          "src": "百川盈孚/华泰研报",
+          "note": "市场均价，同比+55%"
+        },
+        {
+          "date": "2026-12-12",
+          "value": 18000,
+          "src": "百川盈孚",
+          "note": "220公斤装42%母液市场均价"
+        }
+      ]
+    },
+    {
+      "id": "tech_diquat",
+      "stage": "tech",
+      "name": "敌草快二氯盐",
+      "category": "灭生性除草剂 (替代)",
+      "tracks": [
+        "all",
+        "cycle",
+        "reversal"
+      ],
+      "unit": "元/吨",
+      "upstream": [
+        "inter_3mp"
+      ],
+      "downstream": [
+        "form_domestic_brand",
+        "form_global_export"
+      ],
+      "companies": [
+        "000525"
+      ],
+      "logic": "百草枯国内水剂禁用后的核心替代品种，同属联吡啶类除草剂，共享上游吡啶产能。红太阳披露其在敌草快二氯盐领域占据主导市占率。",
+      "points": []
+    },
+    {
+      "id": "tech_glyphosate",
+      "stage": "tech",
+      "name": "草甘膦原药",
+      "category": "大宗灭生性除草剂",
+      "tracks": [
+        "all",
+        "cycle"
+      ],
+      "unit": "元/吨",
+      "upstream": [
+        "raw_yellow_phosphorus",
+        "inter_pmida"
+      ],
+      "downstream": [
+        "form_global_export",
+        "form_domestic_brand"
+      ],
+      "companies": [
+        "600141",
+        "600596",
+        "600389",
+        "600486"
+      ],
+      "logic": "全球第一大单品除草剂（全球产能约118-120万吨，中国约81万吨），国内列为限制类新增项目，前四大企业集中度约70%。核心跟踪海外补库周期与黄磷/甘氨酸价差。",
+      "points": []
+    },
+    {
+      "id": "tech_dicamba",
+      "stage": "tech",
+      "name": "麦草畏原药",
+      "category": "选择性除草剂 (转基因配套)",
+      "tracks": [
+        "all",
+        "cycle",
+        "growth"
+      ],
+      "unit": "万元/吨",
+      "upstream": [
+        "inter_phosgene"
+      ],
+      "downstream": [
+        "form_global_export",
+        "form_domestic_brand"
+      ],
+      "companies": [
+        "600486"
+      ],
+      "logic": "与耐麦草畏转基因作物（大豆/棉花）配套使用的核心除草剂，常与草甘膦复配解决抗性杂草问题。全球产能高度集中，扬农化工为全球龙头。",
+      "points": []
+    },
+    {
+      "id": "tech_glufosinate",
+      "stage": "tech",
+      "name": "草铵膦 / 精草铵膦",
+      "category": "灭生性除草剂 (升级)",
+      "tracks": [
+        "all",
+        "cycle",
+        "growth"
+      ],
+      "unit": "万元/吨",
+      "upstream": [
+        "raw_yellow_phosphorus"
+      ],
+      "downstream": [
+        "form_global_export",
+        "form_domestic_brand"
+      ],
+      "companies": [
+        "002258",
+        "300575"
+      ],
+      "logic": "行业正经历从普通草铵膦向高活性精草铵膦（L-草铵膦，酶法/生化法）的技术迭代与格局重塑，掌握低成本精草铵膦工艺的龙头具备以量补价与替代普通草铵膦的能力。",
+      "points": []
+    },
+    {
+      "id": "tech_chlorantraniliprole",
+      "stage": "tech",
+      "name": "氯虫苯甲酰胺 (康宽)",
+      "category": "双酰胺类杀虫剂",
+      "tracks": [
+        "all",
+        "cycle",
+        "growth",
+        "reversal"
+      ],
+      "unit": "万元/吨",
+      "upstream": [
+        "inter_3mp",
+        "inter_phosgene"
+      ],
+      "downstream": [
+        "form_global_export",
+        "form_domestic_brand"
+      ],
+      "companies": [
+        "000525",
+        "002258",
+        "600486",
+        "603639"
+      ],
+      "logic": "化合物专利到期后进入国内产能释放与全球放量期，价格下移打开对高毒/抗性杀虫剂的替代空间。关键壁垒在于2,3-二氯吡啶（与吡啶碱同源）及K胺自给率。",
+      "points": [
+        {
+          "date": "2026-07",
+          "value": 22.0,
+          "src": "农资与市场",
+          "note": "年内低点"
+        },
+        {
+          "date": "2026-10",
+          "value": 26.5,
+          "src": "农资与市场",
+          "note": "反弹"
+        },
+        {
+          "date": "2026-11-29",
+          "value": 26.0,
+          "src": "中农立华",
+          "note": "报价，成交偏低"
+        }
+      ]
+    },
+    {
+      "id": "tech_pyrethroids",
+      "stage": "tech",
+      "name": "拟除虫菊酯原药",
+      "category": "广谱高效杀虫剂",
+      "tracks": [
+        "all",
+        "growth",
+        "cycle"
+      ],
+      "unit": "万元/吨",
+      "upstream": [
+        "inter_chrysanthemic"
+      ],
+      "downstream": [
+        "form_global_export",
+        "form_domestic_brand"
+      ],
+      "companies": [
+        "600486"
+      ],
+      "logic": "涵盖农用菊酯（高效氯氟氰菊酯、联苯菊酯等）与卫生菊酯，生命周期长、复配需求稳健。龙头依托上游贲亭酸甲酯/功夫酸全自给及辽宁优创基地放量巩固全球定价权。",
+      "points": []
+    },
+    {
+      "id": "tech_mancozeb",
+      "stage": "tech",
+      "name": "代森锰锌原药",
+      "category": "保护性广谱杀菌剂",
+      "tracks": [
+        "all",
+        "cycle",
+        "growth"
+      ],
+      "unit": "万元/吨",
+      "upstream": [
+        "raw_eda_cs2"
+      ],
+      "downstream": [
+        "form_global_export",
+        "form_domestic_brand"
+      ],
+      "companies": [
+        "002734"
+      ],
+      "logic": "全球第一大保护性杀菌剂，几乎无抗药性风险，广泛用于果蔬、马铃薯、大豆（南美亚洲锈病复配刚需）。海外巨头（如UPL等）产能受限叠加南美需求增长，国内龙头利民股份产能4.5万吨/年满产满销，具备显著提价弹性。",
+      "points": []
+    },
+    {
+      "id": "tech_triazoles",
+      "stage": "tech",
+      "name": "三唑类杀菌剂 (戊唑醇/丙硫菌唑等)",
+      "category": "内吸治疗性杀菌剂",
+      "tracks": [
+        "all",
+        "cycle",
+        "growth"
+      ],
+      "unit": "万元/吨",
+      "upstream": [
+        "inter_triazole_key"
+      ],
+      "downstream": [
+        "form_global_export",
+        "form_domestic_brand"
+      ],
+      "companies": [
+        "600486",
+        "002734",
+        "603639"
+      ],
+      "logic": "全球第一大类内吸治疗性杀菌剂（含戊唑醇、苯醚甲环唑、丙环唑、氟环唑及新一代大单品丙硫菌唑）。丙硫菌唑专利到期后在南美大豆及国内小麦赤霉病市场快速放量。",
+      "points": []
+    },
+    {
+      "id": "tech_carbendazim",
+      "stage": "tech",
+      "name": "多菌灵 / 甲基硫菌灵 / 吡唑醚菌酯",
+      "category": "传统及甲氧基丙烯酸酯杀菌剂",
+      "tracks": [
+        "all",
+        "cycle",
+        "growth"
+      ],
+      "unit": "万元/吨",
+      "upstream": [
+        "inter_phosgene"
+      ],
+      "downstream": [
+        "form_global_export",
+        "form_domestic_brand"
+      ],
+      "companies": [
+        "603599",
+        "603639",
+        "002734"
+      ],
+      "logic": "多菌灵/甲基硫菌灵依托光气资源形成高壁垒寡头格局；吡唑醚菌酯兼具防病与植物健康增产属性，经济作物渗透率持续提升。",
+      "points": []
+    },
+    {
+      "id": "form_global_export",
+      "stage": "form",
+      "name": "海外自主登记与制剂出海",
+      "category": "全球B2C/B2B渠道",
+      "tracks": [
+        "all",
+        "growth"
+      ],
+      "unit": "项 (登记证)",
+      "upstream": [
+        "tech_paraquat",
+        "tech_glyphosate",
+        "tech_dicamba",
+        "tech_glufosinate",
+        "tech_chlorantraniliprole",
+        "tech_pyrethroids",
+        "tech_mancozeb",
+        "tech_triazoles",
+        "tech_carbendazim"
+      ],
+      "downstream": [],
+      "companies": [
+        "301035",
+        "000525",
+        "600486",
+        "002734"
+      ],
+      "logic": "跨过跨国农化巨头中间环节，直接在巴西、阿根廷、美国、欧盟获取自主登记证并下沉终端分销，获取品牌溢价与抗周期能力。",
+      "points": []
+    },
+    {
+      "id": "form_domestic_brand",
+      "stage": "form",
+      "name": "国内大单品制剂与农服",
+      "category": "国内终端渠道",
+      "tracks": [
+        "all",
+        "growth",
+        "reversal"
+      ],
+      "unit": "亿元 (营收)",
+      "upstream": [
+        "tech_paraquat",
+        "tech_diquat",
+        "tech_glyphosate",
+        "tech_dicamba",
+        "tech_glufosinate",
+        "tech_chlorantraniliprole",
+        "tech_pyrethroids",
+        "tech_mancozeb",
+        "tech_triazoles",
+        "tech_carbendazim"
+      ],
+      "downstream": [],
+      "companies": [
+        "603639",
+        "000525",
+        "600486",
+        "300575",
+        "002734"
+      ],
+      "logic": "国内《一证一品》政策落地加速中小制剂厂出清，具备原药一体化支撑与大单品品牌策划能力的制剂龙头市场份额持续提升。",
+      "points": []
+    }
+  ],
+  "companies": [
+    {
+      "code": "000525",
+      "name": "红太阳",
+      "total_shares_100m": 13.03,
+      "shares_note": "截至2026年6月30日总股本13.03亿股（2026半年报）",
+      "tracks": [
+        "all",
+        "cycle",
+        "reversal"
+      ],
+      "integration": "极高（吡啶碱全产业链自给）",
+      "core_products": [
+        "3-甲基吡啶",
+        "百草枯",
+        "敌草快二氯盐",
+        "氯虫苯甲酰胺"
+      ],
+      "node_ids": [
+        "raw_acetaldehyde_ammonia",
+        "inter_3mp",
+        "tech_paraquat",
+        "tech_diquat",
+        "tech_chlorantraniliprole",
+        "form_global_export",
+        "form_domestic_brand"
+      ],
+      "capacities": [
+        {
+          "product": "吡啶碱（含3-甲基吡啶）",
+          "node_id": "inter_3mp",
+          "capacity_10k_t": 6.2,
+          "equity_ratio": 1.0,
+          "status": "已建成（含三条产线，历史披露合计6.2万吨）",
+          "src": "公司历史公告/研报"
+        },
+        {
+          "product": "百草枯（折百口径）",
+          "node_id": "tech_paraquat",
+          "capacity_10k_t": 2.0,
+          "equity_ratio": 1.0,
+          "status": "核心在产（全球龙头之一）",
+          "src": "公司公开资料/券商研报"
+        },
+        {
+          "product": "氯虫苯甲酰胺原药",
+          "node_id": "tech_chlorantraniliprole",
+          "capacity_10k_t": 0.2,
+          "equity_ratio": 1.0,
+          "status": "在产2000吨/年（曲靖规划建设6000吨/年）",
+          "src": "2025年4月互动易披露"
+        },
+        {
+          "product": "敌草快二氯盐",
+          "node_id": "tech_diquat",
+          "capacity_10k_t": null,
+          "equity_ratio": 1.0,
+          "status": "国内独家专利主导（年报未单列精确万吨级设计产能）",
+          "src": "2025年报/公开报道"
+        }
+      ],
+      "thesis": "全球吡啶碱及联吡啶除草剂龙头；2024年底完成破产重整并解决历史资金占用，2025年6月成功摘帽，2025年扣非大幅减亏56.37%，叠加百草枯提价与氯虫苯甲酰胺全产业链延伸，具备典型困境反转+周期弹性特征。",
+      "milestones": [
+        {
+          "date": "2021-04-29",
+          "event": "红太阳 → ST红太阳",
+          "detail": "资金占用、内控否定意见"
+        },
+        {
+          "date": "2022-09-14",
+          "event": "债权人申请破产重整",
+          "detail": "南京太化化工申请"
+        },
+        {
+          "date": "2022-11-07",
+          "event": "启动预重整",
+          "detail": "南京中院决定"
+        },
+        {
+          "date": "2024-09-17",
+          "event": "ST红太阳 → *ST红阳",
+          "detail": "法院裁定受理重整，披星"
+        },
+        {
+          "date": "2024-12-06",
+          "event": "重整计划执行完毕",
+          "detail": "资金占用整改完成"
+        },
+        {
+          "date": "2024-12-18",
+          "event": "*ST红阳 → ST红太阳",
+          "detail": "摘星"
+        },
+        {
+          "date": "2025-06-11",
+          "event": "ST红太阳 → 红太阳",
+          "detail": "摘帽"
+        }
+      ]
+    },
+    {
+      "code": "600486",
+      "name": "扬农化工",
+      "total_shares_100m": 4.04,
+      "shares_note": "截至2026年6月30日总股本4.04亿股（2026半年报）",
+      "tracks": [
+        "all",
+        "growth",
+        "cycle"
+      ],
+      "integration": "极高（菊酯关键中间体全自给）",
+      "core_products": [
+        "拟除虫菊酯",
+        "草甘膦",
+        "麦草畏",
+        "氯虫苯甲酰胺",
+        "三唑类/氟啶胺"
+      ],
+      "node_ids": [
+        "inter_chrysanthemic",
+        "inter_phosgene",
+        "inter_triazole_key",
+        "tech_pyrethroids",
+        "tech_glyphosate",
+        "tech_dicamba",
+        "tech_chlorantraniliprole",
+        "tech_triazoles",
+        "form_global_export",
+        "form_domestic_brand"
+      ],
+      "capacities": [
+        {
+          "product": "草甘膦原药",
+          "node_id": "tech_glyphosate",
+          "capacity_10k_t": 3.0,
+          "equity_ratio": 1.0,
+          "status": "在产（成本优势突出）",
+          "src": "公司公告/深度研报"
+        },
+        {
+          "product": "麦草畏原药",
+          "node_id": "tech_dicamba",
+          "capacity_10k_t": 2.5,
+          "equity_ratio": 1.0,
+          "status": "在产（全球第一大产能）",
+          "src": "公司公告/深度研报"
+        },
+        {
+          "product": "拟除虫菊酯原药（含优嘉扩产）",
+          "node_id": "tech_pyrethroids",
+          "capacity_10k_t": 1.42,
+          "equity_ratio": 1.0,
+          "status": "基础产能1.42万吨+优嘉三/四期及辽宁优创持续放量",
+          "src": "深度研报/2025年报"
+        },
+        {
+          "product": "三唑类杀菌剂（苯醚甲环唑/丙环唑等）",
+          "node_id": "tech_triazoles",
+          "capacity_10k_t": null,
+          "equity_ratio": 1.0,
+          "status": "优嘉四期及辽宁优创重点布局（未单列单一合并口径）",
+          "src": "公司公告"
+        }
+      ],
+      "thesis": "先正达集团旗下核心原药平台，全球拟除虫菊酯与麦草畏双龙头；辽宁葫芦岛优创基地持续投产爬坡（2025年已实现营收14.16亿元），兼具研产销一体化护城河与创制转化能力。",
+      "milestones": []
+    },
+    {
+      "code": "002734",
+      "name": "利民股份",
+      "total_shares_100m": 4.72,
+      "shares_note": "2026年8月注销回购股份后总股本4.72亿股（公开披露）",
+      "tracks": [
+        "all",
+        "cycle",
+        "growth"
+      ],
+      "integration": "高（代森锰锌/百菌清全球龙头+生物合成延伸）",
+      "core_products": [
+        "代森锰锌",
+        "百菌清(参股新河)",
+        "三唑类/嘧菌酯",
+        "阿维菌素/甲维盐"
+      ],
+      "node_ids": [
+        "raw_eda_cs2",
+        "inter_triazole_key",
+        "tech_mancozeb",
+        "tech_triazoles",
+        "tech_carbendazim",
+        "form_global_export",
+        "form_domestic_brand"
+      ],
+      "capacities": [
+        {
+          "product": "代森锰锌原药",
+          "node_id": "tech_mancozeb",
+          "capacity_10k_t": 4.5,
+          "equity_ratio": 1.0,
+          "status": "在产4.5万吨/年，满产满销（国内市占率约70%）",
+          "src": "2025年11月互动易及研报"
+        },
+        {
+          "product": "百菌清原药（参股新河公司34%）",
+          "node_id": "tech_carbendazim",
+          "capacity_10k_t": 3.0,
+          "equity_ratio": 0.34,
+          "status": "新河公司产能3.0万吨/年（按34%权益折算1.02万吨）",
+          "src": "2025年11月互动易"
+        },
+        {
+          "product": "三唑类杀菌剂（苯醚甲环唑/丙环唑等）",
+          "node_id": "tech_triazoles",
+          "capacity_10k_t": null,
+          "equity_ratio": 1.0,
+          "status": "在产及在建（未单列合并精确万吨数，可手动补充）",
+          "src": "公司年报"
+        }
+      ],
+      "thesis": "全球代森锰锌与百菌清核心供应商，2026年连续与拜耳（6年预估16亿元）、先正达续签长期战略供货协议；受益于代森锰锌海外供需偏紧及可转债摘牌财务费用大幅下降。",
+      "milestones": []
+    },
+    {
+      "code": "600141",
+      "name": "兴发集团",
+      "total_shares_100m": 11.03,
+      "shares_note": "公开披露总股本约11.03亿股（可按最新可转债转股微调）",
+      "tracks": [
+        "all",
+        "cycle"
+      ],
+      "integration": "极高（矿电磷一体化）",
+      "core_products": [
+        "草甘膦",
+        "黄磷",
+        "甘氨酸",
+        "有机硅",
+        "湿电子化学品"
+      ],
+      "node_ids": [
+        "raw_yellow_phosphorus",
+        "inter_pmida",
+        "tech_glyphosate"
+      ],
+      "capacities": [
+        {
+          "product": "草甘膦原药（甘氨酸法）",
+          "node_id": "tech_glyphosate",
+          "capacity_10k_t": 23.0,
+          "equity_ratio": 1.0,
+          "status": "国内第一大草甘膦产能（23万吨/年）",
+          "src": "2025年跟踪评级报告"
+        }
+      ],
+      "thesis": "磷化工一体化龙头，自备磷矿与水电资源，草甘膦产能高达23万吨/年居国内首位，草甘膦每涨价1万元/吨对应税前利润弹性高达23亿元，周期弹性极强。",
+      "milestones": []
+    },
+    {
+      "code": "600596",
+      "name": "新安股份",
+      "total_shares_100m": 13.5,
+      "shares_note": "公开披露总股本约13.50亿股",
+      "tracks": [
+        "all",
+        "cycle"
+      ],
+      "integration": "高（氯元素循环产业链）",
+      "core_products": [
+        "草甘膦",
+        "工业硅",
+        "有机硅单体及终端"
+      ],
+      "node_ids": [
+        "raw_yellow_phosphorus",
+        "inter_pmida",
+        "tech_glyphosate"
+      ],
+      "capacities": [
+        {
+          "product": "草甘膦原药",
+          "node_id": "tech_glyphosate",
+          "capacity_10k_t": 8.0,
+          "equity_ratio": 1.0,
+          "status": "在产8万吨/年（国内前四大）",
+          "src": "公司公告/研报"
+        }
+      ],
+      "thesis": "草甘膦与有机硅双主业协同（草甘膦副产氯甲烷直接用于有机硅单体生产），构筑独特的氯元素循环经济成本壁垒。",
+      "milestones": []
+    },
+    {
+      "code": "002258",
+      "name": "利尔化学",
+      "total_shares_100m": 8.0,
+      "shares_note": "公开披露总股本约8.00亿股",
+      "tracks": [
+        "all",
+        "cycle",
+        "growth"
+      ],
+      "integration": "高（含磷/吡啶类中间体自给）",
+      "core_products": [
+        "草铵膦/精草铵膦",
+        "氯虫苯甲酰胺",
+        "氯代吡啶类除草剂"
+      ],
+      "node_ids": [
+        "inter_3mp",
+        "tech_glufosinate",
+        "tech_chlorantraniliprole"
+      ],
+      "capacities": [
+        {
+          "product": "草铵膦及精草铵膦折百产能",
+          "node_id": "tech_glufosinate",
+          "capacity_10k_t": null,
+          "equity_ratio": 1.0,
+          "status": "国内最大草铵膦/精草铵膦生产商（多基地技改扩产中，精确折百产能可手动录入）",
+          "src": "2025年报/2026半年报"
+        },
+        {
+          "product": "氯虫苯甲酰胺原药",
+          "node_id": "tech_chlorantraniliprole",
+          "capacity_10k_t": null,
+          "equity_ratio": 1.0,
+          "status": "已完成美/巴/欧自主登记并启动多基地布局",
+          "src": "2026半年报"
+        }
+      ],
+      "thesis": "国内最大的氯代吡啶类农药及草铵膦/精草铵膦原药生产企业，生化法精草铵膦成本行业领先，同步推进氯虫苯甲酰胺与丙硫菌唑多基地放量。",
+      "milestones": []
+    },
+    {
+      "code": "301035",
+      "name": "润丰股份",
+      "total_shares_100m": 2.79,
+      "shares_note": "公开披露总股本约2.79亿股",
+      "tracks": [
+        "all",
+        "growth"
+      ],
+      "integration": "轻资产原药+全球重资产登记渠道",
+      "core_products": [
+        "海外自主登记证",
+        "全球制剂B2C/B2B分销"
+      ],
+      "node_ids": [
+        "form_global_export"
+      ],
+      "capacities": [
+        {
+          "product": "草甘膦/制剂连续化技改",
+          "node_id": "form_global_export",
+          "capacity_10k_t": null,
+          "equity_ratio": 1.0,
+          "status": "商业模式以全球数千项自主登记证与渠道分销为核心，不以单一原药产能弹性定价",
+          "src": "公司公告"
+        }
+      ],
+      "thesis": "中国农药出口领军企业，首创“快速市场进入平台”模式，在拉美、欧盟、北美等高壁垒市场拥有数千项自主登记证，直接分享终端品牌与渠道利润。",
+      "milestones": []
+    },
+    {
+      "code": "603599",
+      "name": "广信股份",
+      "total_shares_100m": 9.1,
+      "shares_note": "公开披露总股本约9.10亿股",
+      "tracks": [
+        "all",
+        "cycle",
+        "growth"
+      ],
+      "integration": "极高（光气牌照+热电联产）",
+      "core_products": [
+        "多菌灵",
+        "甲基硫菌灵",
+        "敌草隆",
+        "对(邻)硝基氯化苯"
+      ],
+      "node_ids": [
+        "raw_acetaldehyde_ammonia",
+        "inter_phosgene",
+        "tech_carbendazim"
+      ],
+      "capacities": [
+        {
+          "product": "光气及光气化系列产品",
+          "node_id": "inter_phosgene",
+          "capacity_10k_t": null,
+          "equity_ratio": 1.0,
+          "status": "拥有稀缺光气定点资质（多菌灵/甲基硫菌灵国内龙头，可在测算表中手动填入具体吨位）",
+          "src": "2025年报"
+        }
+      ],
+      "thesis": "拥有稀缺光气定点生产资质，自建热电联产与基础化工原料，现金流充沛，并向医药/新材料中间体延伸。",
+      "milestones": []
+    },
+    {
+      "code": "603639",
+      "name": "海利尔",
+      "total_shares_100m": 3.4,
+      "shares_note": "公开披露总股本约3.40亿股",
+      "tracks": [
+        "all",
+        "growth"
+      ],
+      "integration": "中高（原药与国内制剂双轮驱动）",
+      "core_products": [
+        "吡唑醚菌酯",
+        "丙硫菌唑",
+        "三唑类杀菌剂",
+        "国内大单品制剂"
+      ],
+      "node_ids": [
+        "inter_triazole_key",
+        "tech_chlorantraniliprole",
+        "tech_triazoles",
+        "tech_carbendazim",
+        "form_domestic_brand"
+      ],
+      "capacities": [
+        {
+          "product": "丙硫菌唑 / 吡唑醚菌酯等杀菌剂原药",
+          "node_id": "tech_triazoles",
+          "capacity_10k_t": null,
+          "equity_ratio": 1.0,
+          "status": "青岛恒宁基地持续释放高端杀菌剂原药产能",
+          "src": "公司公告"
+        }
+      ],
+      "thesis": "国内制剂渠道龙头之一，同时向上游高壁垒杀菌剂（丙硫菌唑、吡唑醚菌酯）原药延伸，受益于国内《一证一品》行业整合。",
+      "milestones": []
+    },
+    {
+      "code": "600389",
+      "name": "江山股份",
+      "total_shares_100m": 4.31,
+      "shares_note": "公开披露总股本约4.31亿股",
+      "tracks": [
+        "all",
+        "cycle"
+      ],
+      "integration": "中高（双路线草甘膦+热电自备）",
+      "core_products": [
+        "草甘膦",
+        "敌敌畏/敌百虫",
+        "阻燃剂"
+      ],
+      "node_ids": [
+        "inter_pmida",
+        "tech_glyphosate"
+      ],
+      "capacities": [
+        {
+          "product": "草甘膦原药（甘氨酸法+IDA法）",
+          "node_id": "tech_glyphosate",
+          "capacity_10k_t": 7.0,
+          "equity_ratio": 1.0,
+          "status": "在产7万吨/年（同时具备双工艺路线）",
+          "src": "可转债募集说明书/研报"
+        }
+      ],
+      "thesis": "国内老牌农化企业，同时掌握甘氨酸法与IDA法草甘膦工艺，自备热电厂，推进贵州/枝江新基地建设。",
+      "milestones": []
+    },
+    {
+      "code": "300575",
+      "name": "先达股份",
+      "total_shares_100m": 4.35,
+      "shares_note": "公开披露总股本约4.35亿股",
+      "tracks": [
+        "all",
+        "growth",
+        "reversal"
+      ],
+      "integration": "中高（创制除草剂差异化）",
+      "core_products": [
+        "烯草酮",
+        "咪唑啉酮类",
+        "创制水稻田除草剂（吡唑喹草酯等）"
+      ],
+      "node_ids": [
+        "tech_glufosinate",
+        "form_domestic_brand"
+      ],
+      "capacities": [
+        {
+          "product": "烯草酮 / 创制除草剂原药",
+          "node_id": "tech_glufosinate",
+          "capacity_10k_t": null,
+          "equity_ratio": 1.0,
+          "status": "专注选择性除草剂细分赛道（可在测算表中手动补充单品产能）",
+          "src": "公司公告"
+        }
+      ],
+      "thesis": "专注选择性除草剂细分赛道，创制化合物（如吡唑喹草酯等抗性杂草解决方案）逐步进入商业化放量周期。",
+      "milestones": []
+    }
+  ],
+  "announcements": []
+}
