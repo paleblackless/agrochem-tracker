@@ -2,7 +2,7 @@
   "meta": {
     "title": "化工-农药全产业链投研跟踪系统 · V3",
     "version": "v3.0",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "auto_pipeline": "GitHub Actions + Python (CNINFO巨潮资讯 + 中农立华公开快讯)",
     "principle": "数据与界面解耦，支持定时脚本自动采集公开披露动态与报价；无公开精确数据时如实留白，严禁编造或插值填充。"
   },
@@ -1123,5 +1123,20 @@
       "milestones": []
     }
   ],
-  "announcements": []
+  "announcements": [
+    {
+      "date": "2026-12-04",
+      "target": "红太阳(000525)",
+      "source": "巨潮资讯(CNINFO)",
+      "title": "甘肃国投关于《兰石重装股票交易异常波动问询函》的回函",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710325.PDF"
+    },
+    {
+      "date": "2026-12-04",
+      "target": "红太阳(000525)",
+      "source": "巨潮资讯(CNINFO)",
+      "title": "兰石集团关于对《兰石重装关于股票交易异常波动的问询函》的回函",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710324.PDF"
+    }
+  ]
 }
