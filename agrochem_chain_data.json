@@ -2,7 +2,7 @@
   "meta": {
     "title": "化工-农药全产业链投研跟踪系统 · V3",
     "version": "v3.0",
-    "updated_at": "2026-12-08",
+    "updated_at": "2026-12-09",
     "auto_pipeline": "GitHub Actions + Python (CNINFO巨潮资讯 + 中农立华公开快讯)",
     "principle": "数据与界面解耦，支持定时脚本自动采集公开披露动态与报价；无公开精确数据时如实留白，严禁编造或插值填充。"
   },
@@ -1124,6 +1124,13 @@
     }
   ],
   "announcements": [
+    {
+      "date": "2026-12-08",
+      "target": "红太阳(000525)",
+      "source": "巨潮资讯(CNINFO)",
+      "title": "兴业证券股份有限公司关于上海阿莱德实业集团股份有限公司内幕信息知情人登记制度的制定和执行情况的核查意见",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-12-08/1225714813.PDF"
+    },
     {
       "date": "2026-12-07",
       "target": "红太阳(000525)",
