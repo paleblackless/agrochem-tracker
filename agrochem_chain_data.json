@@ -2,7 +2,7 @@
   "meta": {
     "title": "化工-农药全产业链投研跟踪系统 · V3",
     "version": "v3.0",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-11",
     "auto_pipeline": "GitHub Actions + Python (CNINFO巨潮资讯 + 中农立华公开快讯)",
     "principle": "数据与界面解耦，支持定时脚本自动采集公开披露动态与报价；无公开精确数据时如实留白，严禁编造或插值填充。"
   },
