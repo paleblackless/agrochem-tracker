@@ -2,7 +2,7 @@
   "meta": {
     "title": "化工-农药全产业链投研跟踪系统 · V3",
     "version": "v3.0",
-    "updated_at": "2026-12-13",
+    "updated_at": "2026-12-14",
     "auto_pipeline": "GitHub Actions + Python (CNINFO巨潮资讯 + 中农立华公开快讯)",
     "principle": "数据与界面解耦，支持定时脚本自动采集公开披露动态与报价；无公开精确数据时如实留白，严禁编造或插值填充。"
   },
@@ -1124,6 +1124,27 @@
     }
   ],
   "announcements": [
+    {
+      "date": "2026-12-13",
+      "target": "红太阳(000525)",
+      "source": "巨潮资讯(CNINFO)",
+      "title": "2026年12月11日投资者关系活动记录表",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-12-14/1225723327.pdf"
+    },
+    {
+      "date": "2026-12-13",
+      "target": "红太阳(000525)",
+      "source": "巨潮资讯(CNINFO)",
+      "title": "睿能科技关于福建睿能科技股份有限公司发行股份及支付现金购买资产并募集配套资金申请的审核问询函回复（第二次修订稿）",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-12-14/1225723297.PDF"
+    },
+    {
+      "date": "2026-12-13",
+      "target": "红太阳(000525)",
+      "source": "巨潮资讯(CNINFO)",
+      "title": "东吴证券股份有限公司关于福建睿能科技股份有限公司发行股份及支付现金购买资产并募集配套资金申请的审核问询函回复之专项核查意见（第二次修订稿）",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-12-14/1225723295.PDF"
+    },
     {
       "date": "2026-12-09",
       "target": "红太阳(000525)",
