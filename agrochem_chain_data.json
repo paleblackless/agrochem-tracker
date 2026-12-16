@@ -2,7 +2,7 @@
   "meta": {
     "title": "化工-农药全产业链投研跟踪系统 · V3",
     "version": "v3.0",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-16",
     "auto_pipeline": "GitHub Actions + Python (CNINFO巨潮资讯 + 中农立华公开快讯)",
     "principle": "数据与界面解耦，支持定时脚本自动采集公开披露动态与报价；无公开精确数据时如实留白，严禁编造或插值填充。"
   },
@@ -1125,11 +1125,25 @@
   ],
   "announcements": [
     {
+      "date": "2026-12-16",
+      "target": "红太阳(000525)",
+      "source": "巨潮资讯(CNINFO)",
+      "title": "投资者关系活动记录表",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-12-16/1225729172.PDF"
+    },
+    {
       "date": "2026-12-15",
       "target": "红太阳(000525)",
       "source": "巨潮资讯(CNINFO)",
       "title": "关于香港子公司完成注册登记的公告",
       "url": "http://static.cninfo.com.cn/finalpage/2026-12-15/1225726770.PDF"
+    },
+    {
+      "date": "2026-12-15",
+      "target": "红太阳(000525)",
+      "source": "巨潮资讯(CNINFO)",
+      "title": "投资者关系活动记录表",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-12-16/1225729158.PDF"
     },
     {
       "date": "2026-12-13",
