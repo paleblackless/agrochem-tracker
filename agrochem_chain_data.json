@@ -2,7 +2,7 @@
   "meta": {
     "title": "化工-农药全产业链投研跟踪系统 · V3",
     "version": "v3.0",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "auto_pipeline": "GitHub Actions + Python (CNINFO巨潮资讯 + 中农立华公开快讯)",
     "principle": "数据与界面解耦，支持定时脚本自动采集公开披露动态与报价；无公开精确数据时如实留白，严禁编造或插值填充。"
   },
@@ -1124,6 +1124,27 @@
     }
   ],
   "announcements": [
+    {
+      "date": "2026-12-23",
+      "target": "红太阳(000525)",
+      "source": "巨潮资讯(CNINFO)",
+      "title": "关于签署《片单合作协议》的公告",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-12-23/1225741922.PDF"
+    },
+    {
+      "date": "2026-12-23",
+      "target": "红太阳(000525)",
+      "source": "巨潮资讯(CNINFO)",
+      "title": "中信证券股份有限公司关于对广州市香雪制药股份有限公司调整资本公积转增股本除权参考价格的计算公式的专项意见",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-12-23/1225741618.PDF"
+    },
+    {
+      "date": "2026-12-23",
+      "target": "红太阳(000525)",
+      "source": "巨潮资讯(CNINFO)",
+      "title": "关于重整计划资本公积转增股本除权事项的公告",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-12-23/1225741616.PDF"
+    },
     {
       "date": "2026-12-22",
       "target": "利民股份(002734)",
