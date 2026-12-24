@@ -2,7 +2,7 @@
   "meta": {
     "title": "化工-农药全产业链投研跟踪系统 · V3",
     "version": "v3.0",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "auto_pipeline": "GitHub Actions + Python (CNINFO巨潮资讯 + 中农立华公开快讯)",
     "principle": "数据与界面解耦，支持定时脚本自动采集公开披露动态与报价；无公开精确数据时如实留白，严禁编造或插值填充。"
   },
@@ -1124,6 +1124,27 @@
     }
   ],
   "announcements": [
+    {
+      "date": "2026-12-24",
+      "target": "红太阳(000525)",
+      "source": "巨潮资讯(CNINFO)",
+      "title": "关于收到重整投资人全部重整投资款的公告",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-12-24/1225744317.PDF"
+    },
+    {
+      "date": "2026-12-24",
+      "target": "红太阳(000525)",
+      "source": "巨潮资讯(CNINFO)",
+      "title": "关于向下修正惠云转债转股价格的公告",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-12-24/1225744242.PDF"
+    },
+    {
+      "date": "2026-12-24",
+      "target": "红太阳(000525)",
+      "source": "巨潮资讯(CNINFO)",
+      "title": "关于控股股东、实际控制人及一致行动人拟通过协议转让方式转让公司部分股份暨权益变动的提示性公告",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-12-24/1225744286.PDF"
+    },
     {
       "date": "2026-12-23",
       "target": "红太阳(000525)",
