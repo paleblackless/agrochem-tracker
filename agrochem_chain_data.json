@@ -2,7 +2,7 @@
   "meta": {
     "title": "化工-农药全产业链投研跟踪系统 · V3",
     "version": "v3.0",
-    "updated_at": "2026-12-25",
+    "updated_at": "2026-12-26",
     "auto_pipeline": "GitHub Actions + Python (CNINFO巨潮资讯 + 中农立华公开快讯)",
     "principle": "数据与界面解耦，支持定时脚本自动采集公开披露动态与报价；无公开精确数据时如实留白，严禁编造或插值填充。"
   },
@@ -1124,6 +1124,41 @@
     }
   ],
   "announcements": [
+    {
+      "date": "2026-12-25",
+      "target": "红太阳(000525)",
+      "source": "巨潮资讯(CNINFO)",
+      "title": "2026年12月24日投资者关系活动记录表",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-12-25/1225747751.PDF"
+    },
+    {
+      "date": "2026-12-25",
+      "target": "红太阳(000525)",
+      "source": "巨潮资讯(CNINFO)",
+      "title": "投资者关系活动记录表",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-12-25/1225747720.PDF"
+    },
+    {
+      "date": "2026-12-25",
+      "target": "红太阳(000525)",
+      "source": "巨潮资讯(CNINFO)",
+      "title": "关于控股股东股权结构变动暨完成工商变更登记的提示性公告",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-12-25/1225747616.PDF"
+    },
+    {
+      "date": "2026-12-25",
+      "target": "红太阳(000525)",
+      "source": "巨潮资讯(CNINFO)",
+      "title": "华泰联合证券有限责任公司关于安徽华人健康医药股份有限公司部分募集资金投资项目延期的核查意见",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-12-25/1225747511.PDF"
+    },
+    {
+      "date": "2026-12-25",
+      "target": "红太阳(000525)",
+      "source": "巨潮资讯(CNINFO)",
+      "title": "关于部分募集资金投资项目延期的公告",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-12-25/1225747510.PDF"
+    },
     {
       "date": "2026-12-24",
       "target": "红太阳(000525)",
